@@ -759,6 +759,7 @@ public class FullDetailsFragment extends Fragment implements RecordingIndicatorV
     TextUnderButton goToSeriesButton = null;
     TextUnderButton queueButton = null;
     TextUnderButton deleteButton = null;
+    TextUnderButton subtitlesButton = null;
     TextUnderButton moreButton;
     TextUnderButton playButton = null;
     TextUnderButton trailerButton = null;
@@ -1018,6 +1019,17 @@ public class FullDetailsFragment extends Fragment implements RecordingIndicatorV
             mDetailsOverviewRow.addAction(deleteButton);
         }
 
+        // Fork feature: search and download subtitles via the server's subtitle providers
+        if (FullDetailsSubtitleSearchKt.canSearchSubtitles(this, mBaseItem)) {
+            subtitlesButton = TextUnderButton.create(requireContext(), R.drawable.ic_subtitles, buttonSize, 0, getString(R.string.subtitle_search), new View.OnClickListener() {
+                @Override
+                public void onClick(View v) {
+                    FullDetailsSubtitleSearchKt.showSubtitleSearch(FullDetailsFragment.this);
+                }
+            });
+            mDetailsOverviewRow.addAction(subtitlesButton);
+        }
+
         if (mSeriesTimerInfo != null) {
             //Settings
             mDetailsOverviewRow.addAction(TextUnderButton.create(requireContext(), R.drawable.ic_settings, buttonSize, 0, getString(R.string.lbl_series_settings), new View.OnClickListener() {
@@ -1130,6 +1142,7 @@ public class FullDetailsFragment extends Fragment implements RecordingIndicatorV
         if (shuffleButton != null) actionsList.add(shuffleButton);
         if (favButton != null) actionsList.add(favButton);
         if (goToSeriesButton != null) actionsList.add(goToSeriesButton);
+        if (subtitlesButton != null) actionsList.add(subtitlesButton);
 
         // reverse the list so the less important actions are hidden first
         Collections.reverse(actionsList);

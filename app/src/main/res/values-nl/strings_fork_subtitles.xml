@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="subtitle_search">Ondertitels zoeken</string>
+    <string name="subtitle_search_choose_language">Taal van de ondertitels</string>
+    <string name="subtitle_search_language_dutch">Nederlands</string>
+    <string name="subtitle_search_language_english">Engels</string>
+    <string name="subtitle_search_searching">Ondertitels zoeken…</string>
+    <string name="subtitle_search_results">Kies een ondertitel</string>
+    <string name="subtitle_search_no_results">Geen ondertitels gevonden</string>
+    <string name="subtitle_search_failed">Zoeken naar ondertitels mislukt</string>
+    <string name="subtitle_search_downloaded">Ondertitel gedownload, je kunt hem kiezen zodra je afspeelt</string>
+    <string name="subtitle_search_download_failed">Downloaden van de ondertitel mislukt</string>
+</resources>

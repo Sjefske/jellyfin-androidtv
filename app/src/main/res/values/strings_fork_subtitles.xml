@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fork feature: subtitle search on the details screen. Kept in a separate file to avoid upstream merge conflicts. -->
+<resources>
+    <string name="subtitle_search">Search subtitles</string>
+    <string name="subtitle_search_choose_language">Subtitle language</string>
+    <string name="subtitle_search_language_dutch">Dutch</string>
+    <string name="subtitle_search_language_english">English</string>
+    <string name="subtitle_search_searching">Searching subtitles…</string>
+    <string name="subtitle_search_results">Choose a subtitle</string>
+    <string name="subtitle_search_no_results">No subtitles found</string>
+    <string name="subtitle_search_failed">Searching subtitles failed</string>
+    <string name="subtitle_search_downloaded">Subtitle downloaded, it is available when you start playback</string>
+    <string name="subtitle_search_download_failed">Downloading the subtitle failed</string>
+</resources>
