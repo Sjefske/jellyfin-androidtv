@@ -11,4 +11,11 @@
     <string name="subtitle_search_failed">Searching subtitles failed</string>
     <string name="subtitle_search_downloaded">Subtitle downloaded, it is available when you start playback</string>
     <string name="subtitle_search_download_failed">Downloading the subtitle failed</string>
+    <string name="subtitle_search_loading">Loading subtitles…</string>
+    <string name="subtitle_search_downloading">Downloading subtitle…</string>
+    <string name="subtitle_search_existing">Already present: %1$s</string>
+    <string name="subtitle_search_existing_none">No subtitles present yet</string>
+    <string name="subtitle_search_external">external</string>
+    <string name="subtitle_search_embedded">embedded</string>
+    <string name="subtitle_search_unknown_language">Unknown language</string>
 </resources>

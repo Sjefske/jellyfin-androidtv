@@ -10,4 +10,11 @@
     <string name="subtitle_search_failed">Zoeken naar ondertitels mislukt</string>
     <string name="subtitle_search_downloaded">Ondertitel gedownload, je kunt hem kiezen zodra je afspeelt</string>
     <string name="subtitle_search_download_failed">Downloaden van de ondertitel mislukt</string>
+    <string name="subtitle_search_loading">Ondertitels laden…</string>
+    <string name="subtitle_search_downloading">Ondertitel downloaden…</string>
+    <string name="subtitle_search_existing">Al aanwezig: %1$s</string>
+    <string name="subtitle_search_existing_none">Nog geen ondertitels aanwezig</string>
+    <string name="subtitle_search_external">extern</string>
+    <string name="subtitle_search_embedded">ingebakken</string>
+    <string name="subtitle_search_unknown_language">Onbekende taal</string>
 </resources>
